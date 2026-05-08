@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Me — Coca</title>
+  <meta name="description" content="关于我的更多细节" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,300;0,400;0,600;0,700;0,800;1,400&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ══ Navigation ══════════════════════════════════════ -->
+  <nav class="nav" id="navbar">
+    <a href="index.html" class="nav__logo">
+      <span class="nav__logo-star">✦</span>
+      <span class="nav__logo-text">Coca</span>
+    </a>
+    <button class="nav__toggle" id="navToggle" aria-label="打开菜单" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav__links" id="navLinks">
+      <li><a href="index.html"    class="nav__link">Home</a></li>
+      <li><a href="about.html"    class="nav__link active">About</a></li>
+      <li><a href="projects.html" class="nav__link">Projects</a></li>
+      <li><a href="contact.html"  class="nav__link">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <!-- ══ Page Hero ═══════════════════════════════════════ -->
+    <section class="page-hero">
+      <p class="page-hero__eyebrow">✦ &nbsp; Get to know me</p>
+      <h1 class="page-hero__title">About Me</h1>
+      <p class="page-hero__desc">礼堂，以及一些关于我的故事。</p>
+    </section>
+
+    <!-- ══ Page Content ════════════════════════════════════ -->
+    <div class="page-content">
+      <div class="about-layout">
+
+        <!-- Sidebar -->
+        <aside class="about-sidebar">
+          <!-- ▸ 头像：把 images/avatar.jpg 替换成你自己的照片 -->
+          <div class="about-avatar">
+            <img src="images/avatar.jpg" alt="我的头像" onerror="this.style.display='none'" />
+            <span style="position:absolute">✦</span>
+          </div>
+
+          <!-- 基本信息表 -->
+          <div class="about-meta">
+            <!-- ▸ 修改这些信息 -->
+            <div class="about-meta__item">
+              <span class="about-meta__label">📍 所在地</span>
+              <span class="about-meta__value">杭州</span>
+            </div>
+            <div class="about-meta__item">
+              <span class="about-meta__label">🎨 专业</span>
+              <span class="about-meta__value">理工科</span>
+            </div>
+            <div class="about-meta__item">
+              <span class="about-meta__label">✦ 状态</span>
+              <span class="about-meta__value">接受合作</span>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Main content -->
+        <div>
+          <div class="about-section">
+            <h2 class="about-section__title">Hi, 我是[脑袋空空的]Coca</h2>
+            <!-- ▸ 在这里写你的自我介绍，可以有多个段落 -->
+            <p>
+              我是Coca。年轻的推理、科幻、奇幻爱好者，擅长摸鱼和空想。
+            </p>
+            <p>
+              最近想写一部长篇奇幻推理小说《多余的骨头》，最近正在写的是北山猛邦《少年检阅官》的同人作《献给少年检阅官的犯罪》。
+            </p>
+          </div>
+
+          <div class="divider">✦ ✧ ✦</div>
+
+          <div class="about-section">
+            <h2 class="about-section__title">我感兴趣的事物</h2>
+            <p>
+              想要以自己创作的推理小说为底本，制作一个AVG类型的游戏。
+              <p>
+              想~成~为~一~体~机~
+            </p>
+          </div>
+
+          <div style="margin-top: 2.5rem; display:flex; gap:1rem; flex-wrap:wrap;">
+            <a href="projects.html" class="btn btn--purple">浏览我的作品 ✦</a>
+            <a href="contact.html"  class="btn btn--ghost" style="color:var(--primary-dark);border-color:var(--primary);">联系我</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ══ Footer ══════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <p class="footer__text">
+        <span class="footer__star">✦</span>
+        Made with love by <strong>Coca</strong>
+        <span class="footer__star" style="animation-delay:-2s">✦</span>
+      </p>
+      <nav class="footer__links" aria-label="Social links">
+        <a href="#" class="footer__link">GitHub</a>
+        <span class="footer__sep" aria-hidden="true">·</span>
+        <a href="#" class="footer__link">Twitter</a>
+        <span class="footer__sep" aria-hidden="true">·</span>
+        <a href="#" class="footer__link">Instagram</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

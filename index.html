@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>✦ Coca — Portfolio</title>
+  <meta name="description" content="个人作品集与主页" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,300;0,400;0,600;0,700;0,800;1,400&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ══ Navigation ══════════════════════════════════════ -->
+  <nav class="nav" id="navbar">
+    <a href="index.html" class="nav__logo">
+      <span class="nav__logo-star">✦</span>
+      <span class="nav__logo-text">Coca</span>
+    </a>
+
+    <button class="nav__toggle" id="navToggle" aria-label="打开菜单" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav__links" id="navLinks">
+      <li><a href="index.html"   class="nav__link active">Home</a></li>
+      <li><a href="about.html"   class="nav__link">About</a></li>
+      <li><a href="projects.html" class="nav__link">Projects</a></li>
+      <li><a href="contact.html" class="nav__link">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <!-- ══ Hero ════════════════════════════════════════════ -->
+    <section class="hero" id="home">
+
+      <!-- 背景照片区域
+           ▸ 使用自己的照片：在下面的 <div> 上加 style:
+             style="background-image:url('images/your-photo.jpg');background-size:cover;background-position:center;"
+           ▸ 或者直接在 style.css 中找到 .hero__bg 修改 background 属性             -->
+      <div class="hero__bg" id="heroBg">
+        <div class="hero__bg-overlay"></div>
+      </div>
+
+      <!-- 漂浮星星装饰 -->
+      <span class="star-float star-float--1">✦</span>
+      <span class="star-float star-float--2">✧</span>
+      <span class="star-float star-float--3">⋆</span>
+      <span class="star-float star-float--4">✦</span>
+      <span class="star-float star-float--5">✧</span>
+      <span class="star-float star-float--6">⋆</span>
+
+      <!-- 主要内容 -->
+      <div class="hero__content">
+        <div class="hero__label">✦ &nbsp; Welcome to my little world &nbsp; ✦</div>
+
+        <h1 class="hero__name">Coca</h1>
+
+        <!-- ▸ 修改身份标签 -->
+        <p class="hero__tagline">Artist &nbsp;·&nbsp; Creator &nbsp;·&nbsp; Dreamer</p>
+
+        <p class="hero__bio">
+          人生微明，<br />
+          幻想为灯。
+        </p>
+
+        <div class="hero__actions">
+          <a href="projects.html" class="btn btn--primary">View My Work ✦</a>
+          <a href="about.html"    class="btn btn--ghost">About Me</a>
+        </div>
+      </div>
+
+      <div class="hero__scroll" aria-hidden="true">
+        <span>scroll</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ══ Content Section ═════════════════════════════════ -->
+    <section class="content-section">
+
+      <!-- 欢迎卡片 -->
+      <div class="welcome-card">
+        <span class="welcome-card__deco">✦</span>
+        <h2 class="welcome-card__title">Nya————</h2>
+        <p class="welcome-card__text">
+          欢迎来到我的个人主页！<br />
+          请随意探索~ ✨
+        </p>
+        <span class="welcome-card__deco welcome-card__deco--right">✧</span>
+      </div>
+
+      <!-- 快速导航卡片 -->
+      <div class="quick-nav">
+        <a href="about.html" class="quick-card">
+          <span class="quick-card__icon">✦</span>
+          <h3 class="quick-card__title">About Me</h3>
+          <p class="quick-card__desc">礼堂，以及一些关于我的故事。</p>
+          <span class="quick-card__link">Read more →</span>
+        </a>
+
+        <a href="projects.html" class="quick-card quick-card--pink">
+          <span class="quick-card__icon">✧</span>
+          <h3 class="quick-card__title">Projects</h3>
+          <p class="quick-card__desc">花园，以及一些恣意生长的灵感。</p>
+          <span class="quick-card__link">View all →</span>
+        </a>
+
+        <a href="contact.html" class="quick-card quick-card--mint">
+          <span class="quick-card__icon">⋆</span>
+          <h3 class="quick-card__title">Contact</h3>
+          <p class="quick-card__desc">电话亭，以及一些将断未断的思念。</p>
+          <span class="quick-card__link">Say hello →</span>
+        </a>
+      </div>
+
+    </section>
+  </main>
+
+  <!-- ══ Footer ══════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <p class="footer__text">
+        <span class="footer__star">✦</span>
+        Made by <strong>Coca</strong>
+        <span class="footer__star" style="animation-delay:-2s">✦</span>
+      </p>
+      <!-- ▸ 社交链接 -->
+      <nav class="footer__links" aria-label="Social links">
+        <a href="https://www.douban.com/people/217143971" class="footer__link">豆瓣</a>
+        <a href="https://steamcommunity.com/profiles/76561199042889104" class="footer__link">Steam</a>
+        <a href="https://github.com/Reelingbit" class="footer__link">GitHub</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

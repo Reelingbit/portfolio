@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — 你的名字</title>
+  <meta name="description" content="我的作品集" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,300;0,400;0,600;0,700;0,800;1,400&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ══ Navigation ══════════════════════════════════════ -->
+  <nav class="nav" id="navbar">
+    <a href="index.html" class="nav__logo">
+      <span class="nav__logo-star">✦</span>
+      <span class="nav__logo-text">你的名字</span>
+    </a>
+    <button class="nav__toggle" id="navToggle" aria-label="打开菜单" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav__links" id="navLinks">
+      <li><a href="index.html"    class="nav__link">Home</a></li>
+      <li><a href="about.html"    class="nav__link">About</a></li>
+      <li><a href="projects.html" class="nav__link active">Projects</a></li>
+      <li><a href="contact.html"  class="nav__link">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <!-- ══ Page Hero ═══════════════════════════════════════ -->
+    <section class="page-hero">
+      <p class="page-hero__eyebrow">✦ &nbsp; My work</p>
+      <h1 class="page-hero__title">Projects</h1>
+      <p class="page-hero__desc">
+        这里汇集了我所有的作品与创作——点击任意一张卡片查看详情。
+      </p>
+    </section>
+
+    <!-- ══ Projects Grid ════════════════════════════════════ -->
+    <div class="page-content">
+      <div class="projects-grid">
+
+        <!-- ▸ 复制下面这个 <article> 块来添加更多作品
+             ▸ href 改成对应的作品页面路径
+             ▸ 图片放在 images/ 文件夹，修改 src
+             ▸ 占位符 emoji 会在图片加载失败时显示              -->
+
+        <article class="project-card">
+          <a href="projects/project-01.html" style="display:contents">
+            <div class="project-card__thumb">
+              <img src="images/project-01.jpg" alt="作品一预览" onerror="this.style.display='none'" />
+              <span>✦</span>
+            </div>
+            <div class="project-card__body">
+              <p class="project-card__tag">Illustration</p>
+              <h2 class="project-card__title">作品一标题</h2>
+              <p class="project-card__desc">
+                在这里写上这个作品的简短介绍，让读者对它产生兴趣，
+                想要点进去了解更多。
+              </p>
+              <span class="project-card__link">View project →</span>
+            </div>
+          </a>
+        </article>
+
+        <article class="project-card">
+          <a href="projects/project-02.html" style="display:contents">
+            <div class="project-card__thumb">
+              <img src="images/project-02.jpg" alt="作品二预览" onerror="this.style.display='none'" />
+              <span>✧</span>
+            </div>
+            <div class="project-card__body">
+              <p class="project-card__tag">Digital Art</p>
+              <h2 class="project-card__title">作品二标题</h2>
+              <p class="project-card__desc">
+                作品二的简短介绍——描述这个项目的核心创意、
+                使用的媒介，或它想要传达的情绪。
+              </p>
+              <span class="project-card__link">View project →</span>
+            </div>
+          </a>
+        </article>
+
+        <article class="project-card">
+          <a href="projects/project-03.html" style="display:contents">
+            <div class="project-card__thumb">
+              <img src="images/project-03.jpg" alt="作品三预览" onerror="this.style.display='none'" />
+              <span>⋆</span>
+            </div>
+            <div class="project-card__body">
+              <p class="project-card__tag">Design</p>
+              <h2 class="project-card__title">作品三标题</h2>
+              <p class="project-card__desc">
+                作品三的简短介绍。可以提到完成时间、灵感来源
+                或你在这个作品中最喜欢的部分。
+              </p>
+              <span class="project-card__link">View project →</span>
+            </div>
+          </a>
+        </article>
+
+        <!-- ▸ 在这里继续添加更多 <article class="project-card"> ... </article> -->
+
+      </div>
+    </div>
+  </main>
+
+  <!-- ══ Footer ══════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <p class="footer__text">
+        <span class="footer__star">✦</span>
+        Made with love by <strong>你的名字</strong>
+        <span class="footer__star" style="animation-delay:-2s">✦</span>
+      </p>
+      <nav class="footer__links" aria-label="Social links">
+        <a href="#" class="footer__link">GitHub</a>
+        <span class="footer__sep" aria-hidden="true">·</span>
+        <a href="#" class="footer__link">Twitter</a>
+        <span class="footer__sep" aria-hidden="true">·</span>
+        <a href="#" class="footer__link">Instagram</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

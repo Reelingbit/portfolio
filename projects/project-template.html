@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>作品标题 — 你的名字</title>
+  <meta name="description" content="作品描述" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,300;0,400;0,600;0,700;0,800;1,400&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet" />
+  <!-- 作品页在 projects/ 子文件夹内，路径需要加 ../ -->
+  <link rel="stylesheet" href="../css/style.css" />
+
+  <style>
+    /* 作品页专属样式 */
+    .project-cover {
+      width: 100%;
+      max-height: 520px;
+      object-fit: cover;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-lg);
+      display: block;
+      margin-bottom: 3rem;
+      background: linear-gradient(135deg, var(--surface) 0%, var(--surface-2) 100%);
+      min-height: 280px;
+    }
+    .project-meta-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-bottom: 2.5rem;
+    }
+    .project-body {
+      max-width: 740px;
+    }
+    .project-body h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.5rem;
+      color: var(--text);
+      margin: 2rem 0 0.75rem;
+    }
+    .project-body p {
+      color: var(--text-soft);
+      line-height: 1.9;
+      margin-bottom: 1rem;
+    }
+    .project-body img {
+      border-radius: var(--radius-sm);
+      box-shadow: var(--shadow);
+      margin: 1.5rem 0;
+      width: 100%;
+    }
+    .project-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 2rem 0;
+      border-top: 1px solid var(--border);
+      margin-top: 4rem;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .project-nav__link {
+      font-weight: 700;
+      color: var(--primary-dark);
+      font-size: 0.95rem;
+      transition: var(--transition);
+    }
+    .project-nav__link:hover { color: var(--primary-deep); }
+  </style>
+</head>
+<body>
+
+  <!-- ══ Navigation ══════════════════════════════════════ -->
+  <nav class="nav" id="navbar">
+    <a href="../index.html" class="nav__logo">
+      <span class="nav__logo-star">✦</span>
+      <span class="nav__logo-text">你的名字</span>
+    </a>
+    <button class="nav__toggle" id="navToggle" aria-label="打开菜单" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav__links" id="navLinks">
+      <li><a href="../index.html"    class="nav__link">Home</a></li>
+      <li><a href="../about.html"    class="nav__link">About</a></li>
+      <li><a href="../projects.html" class="nav__link active">Projects</a></li>
+      <li><a href="../contact.html"  class="nav__link">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <!-- ══ Page Hero ═══════════════════════════════════════ -->
+    <section class="page-hero">
+      <p class="page-hero__eyebrow">
+        <a href="../projects.html" style="color:var(--primary-dark)">← Back to Projects</a>
+      </p>
+      <!-- ▸ 改成作品的分类标签 -->
+      <h1 class="page-hero__title">作品标题</h1>
+      <p class="page-hero__desc">作品的一句话简介。</p>
+    </section>
+
+    <!-- ══ Project Content ══════════════════════════════════ -->
+    <div class="page-content">
+
+      <!-- 封面图 -->
+      <!-- ▸ 替换 src 为真实图片路径 -->
+      <div class="project-cover" style="display:flex;align-items:center;justify-content:center;font-size:5rem;color:var(--primary)">
+        ✦
+      </div>
+
+      <!-- 标签 & 元信息 -->
+      <div class="project-meta-bar">
+        <!-- ▸ 修改标签和时间 -->
+        <span class="tag">Illustration</span>
+        <span class="tag">Digital</span>
+        <span class="tag">2024</span>
+      </div>
+
+      <!-- 正文 -->
+      <div class="project-body">
+        <h2>作品介绍</h2>
+        <p>
+          在这里写上这个作品的详细介绍。可以聊聊创作背景、灵感来源，
+          以及你想通过这个作品传达的情感或故事。
+        </p>
+        <p>
+          也可以描述创作过程中遇到的挑战、你做出的选择，
+          以及这个作品对你来说有什么特别的意义。
+        </p>
+
+        <!-- ▸ 可以插入更多图片 -->
+        <!-- <img src="../images/project-01-detail.jpg" alt="作品细节图" /> -->
+
+        <h2>创作过程</h2>
+        <p>
+          描述你的创作过程，比如使用的工具、材料、技法，
+          或者创作时的心路历程。
+        </p>
+      </div>
+
+      <!-- 底部导航 -->
+      <nav class="project-nav">
+        <!-- ▸ 修改前后作品链接 -->
+        <a href="project-template.html" class="project-nav__link">← 上一个作品</a>
+        <a href="../projects.html" class="project-nav__link" style="color:var(--text-muted)">所有作品</a>
+        <a href="project-template.html" class="project-nav__link">下一个作品 →</a>
+      </nav>
+
+    </div>
+  </main>
+
+  <!-- ══ Footer ══════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <p class="footer__text">
+        <span class="footer__star">✦</span>
+        Made with love by <strong>你的名字</strong>
+        <span class="footer__star" style="animation-delay:-2s">✦</span>
+      </p>
+      <nav class="footer__links" aria-label="Social links">
+        <a href="#" class="footer__link">GitHub</a>
+        <span class="footer__sep" aria-hidden="true">·</span>
+        <a href="#" class="footer__link">Twitter</a>
+        <span class="footer__sep" aria-hidden="true">·</span>
+        <a href="#" class="footer__link">Instagram</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
